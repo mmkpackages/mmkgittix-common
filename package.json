@@ -1,6 +1,6 @@
 {
   "name": "@mmkgittix/common",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "",
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
@@ -9,7 +9,7 @@
   ],
   "scripts": {
     "clean": "del ./build/*",
-    "build": " npm run clean && tsc",
+    "build": "node init &&  npm run clean && tsc",
     "pub": "git add . && git commit -m \"Updating common\" && npm version patch && npm run build && npm publish"
   },
   "keywords": [],
@@ -24,9 +24,11 @@
     "@types/express": "^4.17.9",
     "@types/jsonwebtoken": "^8.5.0",
     "cookie-session": "^1.4.0",
+    "dotenv": "^8.2.0",
     "express": "^4.17.1",
     "express-validator": "^6.8.0",
     "jsonwebtoken": "^8.5.1",
+    "node-fetch": "^3.3.2",
     "node-nats-streaming": "^0.3.2"
   }
 }
